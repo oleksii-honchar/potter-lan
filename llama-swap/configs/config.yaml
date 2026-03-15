@@ -1,0 +1,45 @@
+# llama-swap — Potter LAN: Qwen3.5-27B-UD (Unsloth Q4_K_XL)
+# Optimized for AMD GPU (Vulkan) on potter-lan
+#
+# Model: Qwen3.5-27B-UD-Q4_K_XL.gguf (Unsloth distilled)
+# Location: /models/Qwen3.5-27B-UD-Q4_K_XL.gguf
+# Context: 16384 tokens
+# GPU: AMD (Vulkan) - 33 layers offloaded
+#
+# Memory (32 GB host): --no-mmap + --mlock for better performance
+# GPU Layers: 33 (adjust based on available VRAM)
+#
+# Thinking: Qwen3.5-27B has thinking ON by default (per Unsloth guide)
+#   To disable: add --chat-template-kwargs '{"enable_thinking":false}'
+#
+# Logging: "both" = proxy + upstream (llama-server stdout)
+healthCheckTimeout: 60
+logToStdout: "both"
+logLevel: "info"
+
+groups:
+  always-on:
+    swap: true
+    members:
+      - qwen3.5-27b-ud
+
+models:
+  qwen3.5-27b-ud:
+    name: "Qwen3.5-27B-UD Q4_K_XL"
+    cmd: >
+      llama-server
+      --port ${PORT}
+      --host 0.0.0.0
+      --model /models/Qwen3.5-27B-UD-Q4_K_XL.gguf
+      -c 16384
+      -ub 16384
+      -ngl 33
+      --no-mmap
+      --mlock
+      --temp 0.6
+      --top-p 0.95
+      --warmup
+      --no-webui
+    checkEndpoint: /health
+    proxy: http://127.0.0.1:${PORT}
+    ttl: 600

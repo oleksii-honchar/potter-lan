@@ -1,0 +1,59 @@
+# llama.cpp — Qwen3.5-27B UD-Q4_K_XL (GGUF) 33 GPU layers, Vulkan backend for AMD RX 7600 XT.
+# Config: qwen3_5-27b.ud-q4_k_xl. Requires: potter-net, AMD GPU with Vulkan support + 16GB VRAM.
+# Sampling params (temp, top_p, top_k, min_p) are server defaults; per-request params in the chat/completions body override them.
+# Flags follow Unsloth Qwen3.5 guide (thinking mode, precise coding tasks): ctx 16384, temp 0.6, top_p 0.95, top_k 20, min_p 0.0.
+
+name: llama-cpp
+
+services:
+  qwen35-27b:
+    build:
+      context: .
+      dockerfile: ../docker-files/Dockerfile.latest-llama-vulkan
+    image: llama-cpp-qwen3_5-27b-ud-q4_k_xl:latest
+    container_name: llamacpp-qwen35-27b
+    restart: unless-stopped
+    ports:
+      - "8010:8010"
+    volumes:
+      - ../../models:/models:ro
+      - /dev/dri:/dev/dri  # Vulkan device access for AMD GPU
+    environment:
+      - LLAMA_ARG_THREADS=4
+      - LLAMA_ARG_THREADS_BATCH=4
+      - LLAMA_ARG_N_PARALLEL=2
+      - LLAMA_CPP_USE_VULKAN=1  # Enable Vulkan backend for AMD GPU
+      - VULKAN_DEVICE_INDEX=0   # First GPU device
+    command:
+      - --model
+      - /models/Qwen3.5-27B-UD-Q4_K_XL.gguf
+      - --mmproj
+      - /models/mmproj-F16.gguf
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "8010"
+      - --ctx-size
+      - "16384"
+      - --temp
+      - "0.6"
+      - --top-p
+      - "0.95"
+      - --top-k
+      - "20"
+      - --min-p
+      - "0.00"
+      - -ngl
+      - "33"  # Full offload to AMD GPU (16GB VRAM)
+    networks:
+      - potter-net
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8010/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 180s
+
+networks:
+  potter-net:
+    external: true

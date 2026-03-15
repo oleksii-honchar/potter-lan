@@ -1,0 +1,29 @@
+# llama-swap - Dynamic model switching
+# Automatically swaps between models based on demand
+
+name: llama-swap
+
+services:
+  llama-swap:
+    image: ghcr.io/mostlygeek/llama-swap:latest
+    container_name: llama-swap
+    restart: unless-stopped
+    ports:
+      - "7860:7860"
+    volumes:
+      - ../../models:/models:ro
+      - ./configs/config.yaml:/app/config.yaml:ro
+    environment:
+      - CONFIG_FILE=/app/config.yaml
+    networks:
+      - potter-net
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:7860/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+networks:
+  potter-net:
+    external: true

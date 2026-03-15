@@ -1,0 +1,63 @@
+# Build latest llama.cpp (llama-server) with Vulkan support for AMD GPUs.
+# This Dockerfile builds llama.cpp with GGML_VULKAN=ON for AMD GPU acceleration.
+#
+# Usage (example compose):
+#   services:
+#     llama-cpp-latest:
+#       build:
+#         context: ..
+#         dockerfile: llama.cpp/docker-files/Dockerfile.latest-llama-vulkan
+#       image: llama-cpp-vulkan:latest
+
+FROM ubuntu:22.04 AS llama-builder
+
+# Install build dependencies including Vulkan SDK
+RUN apt-get update && apt-get install -y \
+    pciutils \
+    build-essential \
+    cmake \
+    curl \
+    libcurl4-openssl-dev \
+    git \
+    libvulkan1 \
+    vulkan-tools \
+    mesa-vulkan-drivers \
+ && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /tmp
+
+# Clone llama.cpp repository
+RUN git clone --depth 1 https://github.com/ggml-org/llama.cpp
+
+WORKDIR /tmp/llama.cpp
+
+# Build with Vulkan support (GGML_VULKAN=ON)
+RUN cmake -B build -S . \
+      -DBUILD_SHARED_LIBS=OFF \
+      -DGGML_VULKAN=ON \
+      -DGGML_CUDA=OFF \
+ && cmake --build build --config Release -j --clean-first \
+      --target llama-cli llama-mtmd-cli llama-server llama-gguf-split
+
+# Runtime image with Vulkan support
+FROM ubuntu:22.04
+
+RUN apt-get update && apt-get install -y \
+    ca-certificates \
+    curl \
+    jq \
+    libgomp1 \
+    libvulkan1 \
+    vulkan-tools \
+    mesa-vulkan-drivers \
+ && rm -rf /var/lib/apt/lists/*
+
+# Copy built binaries
+COPY --from=llama-builder /tmp/llama.cpp/build/bin/llama-server /usr/local/bin/llama-server
+
+WORKDIR /app
+
+EXPOSE 8010
+
+ENTRYPOINT ["llama-server"]
+CMD ["--help"]

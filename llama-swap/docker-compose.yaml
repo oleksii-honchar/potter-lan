@@ -11,7 +11,7 @@ services:
     ports:
       - "7860:7860"
     volumes:
-      - ../../models:/models:ro
+      - ./models:/models:ro
       - ./configs/config.yaml:/app/config.yaml:ro
     environment:
       - CONFIG_FILE=/app/config.yaml

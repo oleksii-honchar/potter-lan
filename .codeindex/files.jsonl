@@ -1,0 +1,28 @@
+{"path":"README.md","lang":"markdown","hash":"5e23244161f04b0d","lines":188,"title":"Potter LLM","description":"Local LLM stack optimized for AMD GPUs using Vulkan acceleration."}
+{"path":"lite-llm/docker-compose.yaml","lang":null,"hash":"7fa3b9d39c8ed0dd","lines":28}
+{"path":"lite-llm/lite-llm.md","lang":"markdown","hash":"4e62b02a2790c395","lines":103,"title":"lite-llm Service","description":"Lightweight LLM proxy/router that connects to the llama.cpp backend."}
+{"path":"lite-llm/restart.sh","lang":null,"hash":"4b8d681d76a35ce0","lines":12}
+{"path":"lite-llm/start.sh","lang":null,"hash":"4b0b56d35cb302e8","lines":35}
+{"path":"lite-llm/stop.sh","lang":null,"hash":"8a12253eae485b58","lines":13}
+{"path":"llama-swap/configs/config.yaml","lang":null,"hash":"51d6a8bef26a9e57","lines":45}
+{"path":"llama-swap/docker-compose.yaml","lang":null,"hash":"38bf824af9d5025f","lines":29}
+{"path":"llama-swap/llama-swap.md","lang":"markdown","hash":"88e593cbed49f906","lines":171,"title":"llama-swap Service","description":"Dynamic model switching for LLM inference."}
+{"path":"llama-swap/restart.sh","lang":null,"hash":"f19fa1641f60478d","lines":12}
+{"path":"llama-swap/scripts/download-qwen3.5-27b-ud-q4_k_xl.sh","lang":null,"hash":"ace5900f0f0b2451","lines":28}
+{"path":"llama-swap/scripts/ensure-models.sh","lang":null,"hash":"f03a46c2e35bfc28","lines":33}
+{"path":"llama-swap/scripts/start.sh","lang":null,"hash":"09970d0fa9285f37","lines":20}
+{"path":"llama-swap/start.sh","lang":null,"hash":"4d996b87c8797173","lines":40}
+{"path":"llama-swap/stop.sh","lang":null,"hash":"9e9ebb26fadc7435","lines":13}
+{"path":"llama.cpp/docker-compose/qwen3_5-27b.ud-q4_k_xl-latest.yaml","lang":null,"hash":"98f7132c7938486a","lines":59}
+{"path":"llama.cpp/docker-files/Dockerfile.latest-llama-vulkan","lang":null,"hash":"e0c529768c07e7ca","lines":63}
+{"path":"llama.cpp/llama.cpp.md","lang":"markdown","hash":"f3ed172f174ec119","lines":171,"title":"llama.cpp Service","description":"AMD GPU-optimized llama.cpp service running Qwen3.5-27B UD-Q4_K_XL model with Vulkan backend."}
+{"path":"llama.cpp/restart.sh","lang":null,"hash":"7723561183d6b092","lines":13}
+{"path":"llama.cpp/start.sh","lang":null,"hash":"7239b84b72fbfaf3","lines":35}
+{"path":"llama.cpp/stop.sh","lang":null,"hash":"486dd1651837109a","lines":13}
+{"path":"open-webui/docker-compose.yaml","lang":null,"hash":"df237355b3f5b9fb","lines":34}
+{"path":"open-webui/open-webui.md","lang":"markdown","hash":"5462611f3efc870b","lines":106,"title":"Open WebUI Service","description":"Chat interface for LLMs."}
+{"path":"open-webui/restart.sh","lang":null,"hash":"8cd651b8fd9738e0","lines":12}
+{"path":"open-webui/start.sh","lang":null,"hash":"cbe569f506ae2909","lines":14}
+{"path":"open-webui/stop.sh","lang":null,"hash":"5422e90ad03642fa","lines":13}
+{"path":"start.sh","lang":null,"hash":"3d15608fb115ff6d","lines":19}
+{"path":"stop.sh","lang":null,"hash":"a4d43751a026f847","lines":16}

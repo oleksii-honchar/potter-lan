@@ -1,0 +1,92 @@
+{"file":"README.md","name":"Potter LLM","kind":"section","line":[1,1]}
+{"file":"README.md","name":"Potter LLM/Overview","kind":"section","line":[5,5],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Quick Start","kind":"section","line":[13,13],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Services","kind":"section","line":[23,23],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Services/lite-llm","kind":"section","line":[25,25],"parent":"Potter LLM/Services"}
+{"file":"README.md","name":"Potter LLM/Services/open-webui","kind":"section","line":[35,35],"parent":"Potter LLM/Services"}
+{"file":"README.md","name":"Potter LLM/Services/llama-swap (optional)","kind":"section","line":[45,45],"parent":"Potter LLM/Services"}
+{"file":"README.md","name":"Potter LLM/Configuration","kind":"section","line":[55,55],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Configuration/Environment Variables","kind":"section","line":[57,57],"parent":"Potter LLM/Configuration"}
+{"file":"README.md","name":"Potter LLM/Configuration/Model Files","kind":"section","line":[68,68],"parent":"Potter LLM/Configuration"}
+{"file":"README.md","name":"Potter LLM/Architecture","kind":"section","line":[78,78],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/AMD GPU Requirements","kind":"section","line":[84,84],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Model Recommendations","kind":"section","line":[90,90],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Model Recommendations/Small Models (4-8 GB RAM)","kind":"section","line":[92,92],"parent":"Potter LLM/Model Recommendations"}
+{"file":"README.md","name":"Potter LLM/Model Recommendations/Medium Models (8-16 GB RAM)","kind":"section","line":[100,100],"parent":"Potter LLM/Model Recommendations"}
+{"file":"README.md","name":"Potter LLM/Model Recommendations/Large Models (16+ GB RAM)","kind":"section","line":[108,108],"parent":"Potter LLM/Model Recommendations"}
+{"file":"README.md","name":"Potter LLM/Download Models","kind":"section","line":[115,115],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Troubleshooting","kind":"section","line":[125,125],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/Troubleshooting/AMD GPU Not Detected","kind":"section","line":[127,127],"parent":"Potter LLM/Troubleshooting"}
+{"file":"README.md","name":"Potter LLM/Troubleshooting/Model Won't Load","kind":"section","line":[135,135],"parent":"Potter LLM/Troubleshooting"}
+{"file":"README.md","name":"Potter LLM/Troubleshooting/Service Won't Start","kind":"section","line":[143,143],"parent":"Potter LLM/Troubleshooting"}
+{"file":"README.md","name":"Potter LLM/File Structure","kind":"section","line":[151,151],"parent":"Potter LLM"}
+{"file":"README.md","name":"Potter LLM/References","kind":"section","line":[183,183],"parent":"Potter LLM"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service","kind":"section","line":[1,1]}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Overview","kind":"section","line":[5,5],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Quick Start","kind":"section","line":[14,14],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Requirements","kind":"section","line":[27,27],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Configuration","kind":"section","line":[33,33],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Configuration/Environment Variables","kind":"section","line":[35,35],"parent":"lite-llm Service/Configuration"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/API Endpoints","kind":"section","line":[43,43],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/API Endpoints/Health Check","kind":"section","line":[45,45],"parent":"lite-llm Service/API Endpoints"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/API Endpoints/Chat Completions (OpenAI-compatible)","kind":"section","line":[51,51],"parent":"lite-llm Service/API Endpoints"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Architecture","kind":"section","line":[64,64],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Troubleshooting","kind":"section","line":[72,72],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Troubleshooting/Backend Not Reachable","kind":"section","line":[74,74],"parent":"lite-llm Service/Troubleshooting"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/Troubleshooting/Container Won't Start","kind":"section","line":[82,82],"parent":"lite-llm Service/Troubleshooting"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/File Structure","kind":"section","line":[90,90],"parent":"lite-llm Service"}
+{"file":"lite-llm/lite-llm.md","name":"lite-llm Service/References","kind":"section","line":[101,101],"parent":"lite-llm Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service","kind":"section","line":[1,1]}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Overview","kind":"section","line":[5,5],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Quick Start","kind":"section","line":[14,14],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Requirements","kind":"section","line":[27,27],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Configuration","kind":"section","line":[33,33],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Configuration/Config File","kind":"section","line":[35,35],"parent":"llama-swap Service/Configuration"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Configuration/Config File Structure","kind":"section","line":[49,49],"parent":"llama-swap Service/Configuration"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Configuration/Adding More Models","kind":"section","line":[84,84],"parent":"llama-swap Service/Configuration"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/API Endpoints","kind":"section","line":[93,93],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/API Endpoints/Health Check","kind":"section","line":[95,95],"parent":"llama-swap Service/API Endpoints"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/API Endpoints/Model List","kind":"section","line":[101,101],"parent":"llama-swap Service/API Endpoints"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/API Endpoints/Chat Completions","kind":"section","line":[107,107],"parent":"llama-swap Service/API Endpoints"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Model Management","kind":"section","line":[120,120],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Architecture","kind":"section","line":[128,128],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Troubleshooting","kind":"section","line":[136,136],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Troubleshooting/Model Not Found","kind":"section","line":[138,138],"parent":"llama-swap Service/Troubleshooting"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Troubleshooting/Container Won't Start","kind":"section","line":[146,146],"parent":"llama-swap Service/Troubleshooting"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/Troubleshooting/GPU Not Utilized","kind":"section","line":[154,154],"parent":"llama-swap Service/Troubleshooting"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/File Structure","kind":"section","line":[158,158],"parent":"llama-swap Service"}
+{"file":"llama-swap/llama-swap.md","name":"llama-swap Service/References","kind":"section","line":[169,169],"parent":"llama-swap Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service","kind":"section","line":[1,1]}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Overview","kind":"section","line":[5,5],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Quick Start","kind":"section","line":[15,15],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Requirements","kind":"section","line":[28,28],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Configuration","kind":"section","line":[38,38],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Configuration/Sampling Parameters (Server Defaults)","kind":"section","line":[40,40],"parent":"llama.cpp Service/Configuration"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Configuration/Environment Variables","kind":"section","line":[51,51],"parent":"llama.cpp Service/Configuration"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/API Endpoints","kind":"section","line":[61,61],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/API Endpoints/Health Check","kind":"section","line":[63,63],"parent":"llama.cpp Service/API Endpoints"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/API Endpoints/Chat Completions (OpenAI-compatible)","kind":"section","line":[69,69],"parent":"llama.cpp Service/API Endpoints"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/API Endpoints/Text Completions","kind":"section","line":[84,84],"parent":"llama.cpp Service/API Endpoints"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Troubleshooting","kind":"section","line":[96,96],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Troubleshooting/GPU Not Detected","kind":"section","line":[98,98],"parent":"llama.cpp Service/Troubleshooting"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Troubleshooting/Model Loading Fails","kind":"section","line":[113,113],"parent":"llama.cpp Service/Troubleshooting"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Troubleshooting/Container Won't Start","kind":"section","line":[122,122],"parent":"llama.cpp Service/Troubleshooting"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Troubleshooting/Poor Performance","kind":"section","line":[130,130],"parent":"llama.cpp Service/Troubleshooting"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/Build Information","kind":"section","line":[139,139],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/File Structure","kind":"section","line":[153,153],"parent":"llama.cpp Service"}
+{"file":"llama.cpp/llama.cpp.md","name":"llama.cpp Service/References","kind":"section","line":[167,167],"parent":"llama.cpp Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service","kind":"section","line":[1,1]}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Overview","kind":"section","line":[5,5],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Quick Start","kind":"section","line":[14,14],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Requirements","kind":"section","line":[27,27],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Configuration","kind":"section","line":[33,33],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Configuration/Environment Variables","kind":"section","line":[35,35],"parent":"Open WebUI Service/Configuration"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Configuration/Initial Setup","kind":"section","line":[44,44],"parent":"Open WebUI Service/Configuration"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Features","kind":"section","line":[51,51],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Architecture","kind":"section","line":[59,59],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Troubleshooting","kind":"section","line":[65,65],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Troubleshooting/Backend Not Connected","kind":"section","line":[67,67],"parent":"Open WebUI Service/Troubleshooting"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Troubleshooting/Container Won't Start","kind":"section","line":[75,75],"parent":"Open WebUI Service/Troubleshooting"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/Troubleshooting/Authentication Issues","kind":"section","line":[83,83],"parent":"Open WebUI Service/Troubleshooting"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/File Structure","kind":"section","line":[92,92],"parent":"Open WebUI Service"}
+{"file":"open-webui/open-webui.md","name":"Open WebUI Service/References","kind":"section","line":[103,103],"parent":"Open WebUI Service"}
